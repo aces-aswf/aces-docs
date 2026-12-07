@@ -146,6 +146,7 @@ nav:
       - 'ACES Metadata File (AMF)':
         - 'Specification': amf/specification/index.md
         - 'Implementation Guide': amf/guides/implementation/index.md
+        - 'Reference Library': amf/reference-library/index.md
       - 'Common LUT Format':
         - 'Specification': clf/specification/index.md
         - 'Implementation Guide': clf/guides/index.md
