@@ -9,6 +9,10 @@ title: AMF Implementation Guide
 ACES Metadata File Implementation Guidelines and Best Practices 
 ================
 
+For a Python implementation, see the [AMF Reference Library](../../reference-library/index.md),
+which provides tools for reading, writing, and validating AMF v2 documents. It
+supports the AMF v2.0 schema with ACES 1.x and 2.x system versions.
+
 
 Scope
 ----------------
